@@ -2,6 +2,8 @@
 
 给 **vivo / iQOO 的 Linux 4.9 内核**自动打补丁，使 Magisk 等 root 方案能正常工作。
 
+✅真机验证已支持 Magisk 24.3 / 25.2 / 26.4 / 28.1 / 30.7 / 31.1 。
+
 本仓库基于上游 [4accccc/vivo-4.x-kernel-autopatch](https://github.com/4accccc/vivo-4.x-kernel-autopatch) 的 **Kernel4.9 Python 实现**，去掉了 CSharp / Legacy 两个旧实现，并扩展了对 `4.9.77+` 固件的支持（见「本仓库相对上游的改动」）。
 
 > **警告**：改内核有变砖风险。不理解这个工具在做什么，请不要使用。
